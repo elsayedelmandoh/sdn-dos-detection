@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+models/
+data/nslkdd/
+docs/results/predictions/
+docs/results/scored-flows.csv*
+.pytest_cache/
+.venv/
