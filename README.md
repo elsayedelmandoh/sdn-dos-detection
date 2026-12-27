@@ -21,7 +21,7 @@ A software-defined network keeps a counter for every flow that crosses its switc
 
 This project turns that idea into a working detector. It trains four classifiers on flow records, evaluates them the way the original study did and then on three harder splits that a random train/test split hides, and repeats the pipeline on NSL-KDD so the result is not tied to a single dataset. Every number in this README comes from `docs/results/metrics.json`, written by the training run itself, together with the SHA-256 of the data file and the exact split it was measured on.
 
-The repository started as coursework: a paper and a PyCaret notebook (`docs/paper/` and `docs/legacy-notebooks/`). The paper reported 0.9999 accuracy on a random 80/20 split. That number reproduces here, and the rest of the repository answers the question it leaves open: how much of it survives when the test traffic is not drawn from the same pool as the training traffic.
+The repository started as coursework: a paper and a PyCaret notebook (`docs/paper/dos-detection-paper.docx` and `notebooks/sdn_dos_detection.ipynb`). The paper reported 0.9999 accuracy on a random 80/20 split. That number reproduces here, and the rest of the repository answers the question it leaves open: how much of it survives when the test traffic is not drawn from the same pool as the training traffic.
 
 ## Key Features
 
@@ -197,10 +197,12 @@ The trained random forest scored 104,345 flow records in 0.638 seconds on the re
 │   ├── data.md                      datasets, cleaning, splits, fingerprints
 │   ├── methodology.md               features, models, evaluation protocol
 │   ├── results.md                   every measured number and figure
-│   ├── paper/                       the original paper
-│   ├── legacy-notebooks/            the original PyCaret notebook
+│   ├── paper/                       the original paper (docx)
 │   ├── results/                     metrics.json, leaderboard.csv, threshold_sweep.csv
 │   └── images/                      figures used in this README
+├── notebooks/sdn_dos_detection.ipynb  the original PyCaret notebook
+├── notebook.ipynb                   the original working notebook
+├── Detection of Denial of Service.docx, *.pkl, *.png, info/   the original coursework artifacts
 ├── requirements.txt
 └── LICENSE
 ```
